@@ -4,7 +4,7 @@
 
 **Zero-dependency scanner & sanitizer for invisible zero-width characters and Trojan Source Unicode attacks.**
 
-[![npm version](https://img.shields.io/npm/v/unghost?style=flat-square&color=58a6ff)](https://www.npmjs.com/package/unghost)
+[![npm](https://img.shields.io/badge/npm-not%20published%20yet-lightgrey?style=flat-square)](#install)
 [![license](https://img.shields.io/github/license/xxnetme/unghost?style=flat-square&color=3fb950)](LICENSE)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](#)
 [![node](https://img.shields.io/badge/node-%3E%3D18.0.0-blue?style=flat-square)](https://nodejs.org)
@@ -14,7 +14,8 @@
 Protect your codebase, CI pipelines, and LLM prompts against hidden steganography, invisible character syntax errors, and Trojan Source (CVE-2021-42574) direction attacks.
 
 ```bash
-npx unghost scan .
+npm i -g github:xxnetme/unghost   # install from the repository (works today)
+npx unghost scan .                # once 0.1.0 is published to npm
 npx unghost clean ./src
 ```
 
@@ -31,6 +32,15 @@ npx unghost clean ./src
 ---
 
 ### CLI Usage
+
+### Install
+
+```bash
+npm i -g github:xxnetme/unghost     # from the repository, no npm registry needed
+git clone https://github.com/xxnetme/unghost && node bin/unghost.js scan .   # no install at all
+```
+
+The npm badge above said `npx unghost` while the package was not published, so the first command anyone tried answered 404. The install line points at the repository until `0.1.0` is on the registry.
 
 #### 1. Scan your repository
 ```bash
