@@ -23,6 +23,15 @@ npx unghost clean ./src
 
 ---
 
+### Demo
+
+<img src="docs/demo.svg" alt="unghost scan reporting U+202E, U+2066, U+2069 and three U+200B in one fixture" width="760">
+
+The fixture is in [`examples/trojan-source.js`](examples/trojan-source.js): four lines where one `U+202E` makes
+`return user.name === 'guest'` read as `admin` in an editor, while the compiler sees something else entirely.
+
+---
+
 ### What it detects
 
 * **Trojan Source Attacks (CVE-2021-42574):** Bidi overrides (`U+202E`, `U+202A`-`U+202D`, `U+2066`-`U+2069`) used to visually reverse code execution order and disguise malicious logic inside innocent-looking comments.

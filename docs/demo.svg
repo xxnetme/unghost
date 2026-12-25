@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+<rect width="100%" height="100%" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect width="100%" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="100%" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="5.5" fill="#ff5f56"/><circle cx="40" cy="17" r="5.5" fill="#ffbd2e"/><circle cx="60" cy="17" r="5.5" fill="#27c93f"/>
+<text x="380" y="21" fill="#8b949e" text-anchor="middle" font-size="12">unghost — scan</text>
+<text x="22" y="54" fill="#7ee787" xml:space="preserve">$ <tspan fill="#c9d1d9">npx unghost scan .</tspan></text>
+<text x="22" y="98" fill="#ff7b72" xml:space="preserve">✖ <tspan fill="#c9d1d9">Found invisible characters in 1 file(s):</tspan></text>
+<text x="22" y="142" fill="#e3b341" xml:space="preserve"><tspan fill="#c9d1d9">examples/trojan-source.js</tspan></text>
+<text x="22" y="164" fill="#79c0ff" xml:space="preserve">  Line 5, Col 14: <tspan fill="#c9d1d9">U+202E — Right-to-Left Override (RLO - Trojan Source)</tspan></text>
+<text x="22" y="186" fill="#79c0ff" xml:space="preserve">  Line 5, Col 18: <tspan fill="#c9d1d9">U+2066 — Left-to-Right Isolate (LRI - Trojan Source)</tspan></text>
+<text x="22" y="208" fill="#79c0ff" xml:space="preserve">  Line 5, Col 52: <tspan fill="#c9d1d9">U+2069 — Pop Directional Isolate (PDI - Trojan Source)</tspan></text>
+<text x="22" y="230" fill="#79c0ff" xml:space="preserve">  Line 6, Col 48: <tspan fill="#c9d1d9">U+200B — Zero-Width Space (ZWSP)</tspan></text>
+<text x="22" y="252" fill="#79c0ff" xml:space="preserve">  Line 6, Col 49: <tspan fill="#c9d1d9">U+200B — Zero-Width Space (ZWSP)</tspan></text>
+<text x="22" y="274" fill="#79c0ff" xml:space="preserve">  Line 6, Col 50: <tspan fill="#c9d1d9">U+200B — Zero-Width Space (ZWSP)</tspan></text>
+</svg>
